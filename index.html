@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spot the Tell — AI &amp; Scam Detection Challenge (poidh #1586)</title>
+  <meta name="description" content="A free, family-friendly game that teaches you to spot AI scams, fake texts, voice clones and crypto traps by tapping the exact warning sign.">
+  <meta name="theme-color" content="#f4efe4">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Spot the Tell — AI &amp; Scam Detection Challenge">
+  <meta property="og:description" content="8 real-world scam and AI cases. Tap the exact red flag, learn what to check, and earn a shareable score card. Built for families and seniors.">
+  <meta property="og:image" content="https://dinhkhang199.github.io/spot-the-tell-poidh/og-card.png">
+  <meta property="og:url" content="https://dinhkhang199.github.io/spot-the-tell-poidh/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Spot the Tell — AI &amp; Scam Detection Challenge">
+  <meta name="twitter:description" content="Can you spot the tell? 8 scam &amp; AI cases for the whole family. Tap the red flag, learn the safe move.">
+  <meta name="twitter:image" content="https://dinhkhang199.github.io/spot-the-tell-poidh/og-card.png">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#game">Skip to the game</a>
+
+  <header class="masthead">
+    <div class="masthead__inner">
+      <p class="masthead__kicker">The Everyday Security Desk</p>
+      <h1 class="masthead__title">Spot the Tell</h1>
+      <p class="masthead__tagline">
+        Tap the clues in each message, then choose your verdict. Earn one point for the verdict and one for finding the key clues.
+      </p>
+      <ul class="masthead__facts">
+        <li><span aria-hidden="true">✓</span> 8 fictional cases</li>
+        <li><span aria-hidden="true">✓</span> 3 difficulty tiers</li>
+        <li><span aria-hidden="true">✓</span> Shareable score card</li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="game" class="game" tabindex="-1">
+    <section class="panel" aria-labelledby="progressHeading">
+      <div class="progress" aria-live="polite">
+        <div class="progress__meta">
+          <p id="progressHeading" class="progress__case">Case <span id="caseNum">1</span> of 8</p>
+          <p class="progress__tier" id="tierLabel">Tier 1 · Everyday Inbox &amp; SMS</p>
+        </div>
+        <div class="progress__bar" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" aria-label="Case progress">
+          <span class="progress__fill" id="progressFill"></span>
+        </div>
+        <p class="progress__score">Score: <strong id="scoreValue">0</strong> / <strong id="scoreMax">0</strong></p>
+      </div>
+    </section>
+
+    <section id="caseStage" class="stage" aria-live="polite">
+      <!-- Case rendered by app.js -->
+    </section>
+
+    <section id="takeawayStage" class="takeaway-stage" aria-live="polite" hidden>
+      <!-- Takeaway rendered by app.js -->
+    </section>
+
+    <section id="resultStage" class="result-stage" aria-live="polite" hidden>
+      <!-- Final results rendered by app.js -->
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="colophon__inner">
+      <p class="colophon__links">
+        This game is an entry for
+        <a href="https://poidh.xyz/base/bounty/1586" target="_blank" rel="noopener noreferrer">poidh Base Bounty #1586</a>
+        · Open source on
+        <a href="https://github.com/dinhkhang199/spot-the-tell-poidh" target="_blank" rel="noopener noreferrer">GitHub</a>.
+      </p>
+      <p class="colophon__disclosure">
+        AI tools helped create this game. All eight cases are fictional.
+      </p>
+      <p class="colophon__note">No tracking. No accounts. Everything runs in your browser. Not financial or legal advice.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
